@@ -1,0 +1,48 @@
+{
+  "name": "identity-blockchain-proto",
+  "version": "1.0.0",
+  "description": "Permissioned Consortium Blockchain KYC Prototype",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "lint": "tsc --noEmit",
+    "format": "prettier --write src/"
+  },
+  "dependencies": {
+    "@astrojs/react": "^3.2.0",
+    "@astrojs/tailwind": "^5.1.0",
+    "@radix-ui/react-slot": "^1.1.0",
+    "@tanstack/react-query": "^5.50.0",
+    "astro": "^5.16.4",
+    "autoprefixer": "^10.4.20",
+    "axios": "^1.7.7",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "ethers": "^6.13.0",
+    "eventemitter3": "^5.0.1",
+    "face-api.js": "^0.20.0",
+    "framer-motion": "^11.3.0",
+    "lucide-react": "^0.408.0",
+    "postcss": "^8.4.40",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "recharts": "^2.12.7",
+    "shadcn-ui": "^0.9.5",
+    "snarkjs": "^0.7.0",
+    "tailwind-merge": "^2.4.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.4.0",
+    "viem": "^2.21.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "prettier": "^3.3.3",
+    "prettier-plugin-tailwindcss": "^0.6.6"
+  }
+}
