@@ -1,0 +1,24 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import { Button } from '@/components/ui/button';
+import { ArrowLeft } from 'lucide-react';
+
+---
+
+<Layout title="404 - Page Not Found">
+  <main class="min-h-screen grid place-items-center bg-background text-foreground p-6">
+    <div class="text-center space-y-6">
+      <h1 class="text-9xl font-bold text-primary/20">404</h1>
+      <div class="space-y-2">
+         <h2 class="text-2xl font-bold">Page not found</h2>
+         <p class="text-muted-foreground">The page you are looking for doesn't exist or has been moved.</p>
+      </div>
+      
+      <Button asChild>
+        <a href="/">
+          <ArrowLeft className="mr-2 h-4 w-4" /> Back to Home
+        </a>
+      </Button>
+    </div>
+  </main>
+</Layout>
